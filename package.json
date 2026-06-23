@@ -1,0 +1,28 @@
+{
+  "name": "job-bot",
+  "version": "1.0.0",
+  "description": "Cheirador de Vagas — co-piloto de candidaturas: descobre, pontua e prepara candidaturas para revisão humana",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/iniciar.ts",
+    "iniciar": "tsx src/iniciar.ts",
+    "smoke": "tsx src/smoke.ts",
+    "descobrir": "tsx src/descobrir.ts",
+    "preparar": "tsx src/preparar.ts",
+    "responder": "tsx src/responder.ts",
+    "repreparar": "tsx src/repreparar.ts",
+    "repontuar": "tsx src/repontuar.ts",
+    "painel": "tsx src/painel.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

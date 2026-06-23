@@ -1,0 +1,49 @@
+{
+  "sites": [
+    {
+      "nome": "Gupy",
+      "urls_busca": [
+        "https://portal.gupy.io/job-search/term=estagio+desenvolvimento",
+        "https://portal.gupy.io/job-search/term=estagio+programacao",
+        "https://portal.gupy.io/job-search/term=desenvolvedor+junior&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
+        "https://portal.gupy.io/job-search/term=desenvolvedor+full+stack&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
+        "https://portal.gupy.io/job-search/term=desenvolvedor+php&workplaceTypes[]=remote&workplaceTypes[]=hybrid",
+        "https://portal.gupy.io/job-search/term=desenvolvedor+flutter&workplaceTypes[]=remote&workplaceTypes[]=hybrid"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "Buscar vagas de ESTAGIO ou JUNIOR em desenvolvimento de software. Perfil do candidato: PHP/Laravel, Dart/Flutter, Python, JavaScript, HTML/CSS, full stack e mobile. PULAR vagas que exigem senioridade pleno/senior, ou que pedem stacks totalmente fora do perfil (ex: vaga 100% .NET senior). Para cada vaga relevante: abrir, ler a descricao completa, pontuar com pontuar_vaga, e (em dry-run) preparar a candidatura SEM enviar. Respeitar a regra de localizacao: remoto preferido; presencial/hibrido apenas em Porto Alegre e regiao metropolitana.",
+      "ativo": true
+    },
+    {
+      "nome": "Vagas.com",
+      "urls_busca": [
+        "https://www.vagas.com.br/vagas-de-estagio-desenvolvedor",
+        "https://www.vagas.com.br/vagas-de-desenvolvedor-junior"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "Estagio ou junior em desenvolvimento. Mesmo perfil e regras do Gupy.",
+      "ativo": false
+    },
+    {
+      "nome": "LinkedIn",
+      "urls_busca": [
+        "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20junior&location=Brasil&f_WT=2&f_E=2",
+        "https://www.linkedin.com/jobs/search/?keywords=est%C3%A1gio%20desenvolvimento&location=Brasil&f_E=1",
+        "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20php&location=Brasil&f_WT=2",
+        "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20flutter&location=Brasil&f_WT=2"
+      ],
+      "tipo": "linkedin",
+      "instrucoes": "APENAS DESCOBERTA (ver e pontuar vagas). NÃO preencher candidatura automaticamente — LinkedIn bane conta por automação. O usuário se candidata manualmente via 'Ver vaga'.",
+      "ativo": true
+    },
+    {
+      "nome": "Indeed",
+      "urls_busca": [
+        "https://br.indeed.com/jobs?q=estagio+desenvolvedor&l=Porto+Alegre"
+      ],
+      "tipo": "portal_vagas",
+      "instrucoes": "DESATIVADO no piloto.",
+      "ativo": false
+    }
+  ]
+}
